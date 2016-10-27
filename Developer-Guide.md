@@ -1,8 +1,10 @@
-# Requirement
+# --
 
 PHP framework: [Laravel 5.3](https://laravel.com/)
 
 Template: [Google Material Design](https://getmdl.io)
+
+Icons: [https://material.io/icons/](https://material.io/icons/)
 
 Git Flow: https://github.com/petervanderdoes/gitflow-avh/wiki/Installation
 
