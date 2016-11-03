@@ -1,4 +1,4 @@
-# Definiton of Done
+# Definition of Done
 
 The code must meet the following criteria:
 
