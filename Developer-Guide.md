@@ -80,3 +80,8 @@ Set-up database:
 
 
 and finally open your browser and enter http://local.projektak.com
+
+
+##phpMyAdmin
+
+http://localhost:8080/
