@@ -20,6 +20,10 @@ Clone your fork:
 
 `git clone your-fork`
 
+Checkout develop branch:
+
+`git checkout develop`
+
 Init and update submodules (laradock):
 
 `git submodule update --init --recursive`
